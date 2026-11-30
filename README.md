@@ -12,6 +12,7 @@ DevOps / DevSecOps Engineer — building, automating, and securing cloud-native 
 ### 🏭 Case Studies
 Real systems I deployed and operated. The code is private, so the architecture, decisions and results are documented instead.
 - **[University Admissions Portal](https://github.com/m-sajid-ali/case-studies/blob/main/admissions-portal.md)** — Diagnosed and fixed crashes under peak admission load (~8–12k applicants): containerized Django/Gunicorn/PostgreSQL behind Nginx, private database network, performance tuning, and centralized TLS for every app on the server.
+- **[Automated DOMjudge Contest Infrastructure](https://github.com/m-sajid-ali/case-studies/blob/main/domjudge-contest-infrastructure.md)** — One-command deployment of the full DOMjudge platform for ICPC Asia Regionals (300–400 teams, ~2 events a year) and the Ignite contest (1,375 teams), which ran to completion without interruption after live tuning; judging capacity scales by adding judgehosts in minutes.
 - **[Secure CI/CD Pipeline to Amazon EKS](https://github.com/m-sajid-ali/case-studies/blob/main/eks-cicd-pipeline.md)** — Built an automated CodeCommit → CodePipeline → CodeBuild pipeline for a Middle East client's web application: lint, test, a SonarQube quality gate that blocks failing builds, commit-tagged images to ECR, and kubectl deployment to EKS, plus the Kubernetes manifests, Parameter Store secrets handling, and Route 53 DNS automation.
 
 ### 🚀 Projects
